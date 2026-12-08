@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photo-frame-retake"
+description = "Photo Frame Retake"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+photo-frame-retake = "photo_frame_retake:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["photo_frame_retake"]

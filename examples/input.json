@@ -1,0 +1,23 @@
+{
+  "frames": [
+    {
+      "id": "front",
+      "approved": true,
+      "exposure": 2
+    },
+    {
+      "id": "detail",
+      "approved": false,
+      "exposure": 1
+    },
+    {
+      "id": "side",
+      "approved": true,
+      "exposure": 3
+    }
+  ],
+  "retake": {
+    "id": "detail",
+    "exposure": 4
+  }
+}

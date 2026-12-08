@@ -1,0 +1,25 @@
+{
+  "approved": [
+    "front",
+    "side"
+  ],
+  "jobs": [
+    {
+      "id": "detail",
+      "attempt": 2,
+      "exposure": 4
+    }
+  ],
+  "history": [
+    {
+      "attempt": 1,
+      "exposure": 1,
+      "status": "rejected"
+    },
+    {
+      "attempt": 2,
+      "exposure": 4,
+      "status": "queued"
+    }
+  ]
+}
